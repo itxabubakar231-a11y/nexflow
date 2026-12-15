@@ -1,0 +1,789 @@
+/* The original module views keep their Tailwind sizing. The dashboard scales its
+   rem grid within readable limits at laptop and desktop widths. */
+:root {
+  --forest: #0b241d;
+  --forest-ink: #091d19;
+  --emerald: #095432;
+  --hover: #0b6b41;
+  --canvas: #f8f9f5;
+  --surface: #fff;
+  --ink: #101714;
+  --muted: #55645d;
+  --line: #e2e7e3;
+  --positive: #39c95e;
+  --mint: #eaf8ed;
+  --success: #0b6c30;
+  --danger: #b02329;
+  --rose: #ffebeb;
+  --amber: #825d0a;
+  --gold: #fff4cb;
+  --weight-medium: 530;
+  --weight-label: 560;
+  --weight-title: 590;
+  --radius: 0.625rem;
+  --corner: 0.42rem;
+  --control: 2.5rem;
+  --icon: 1.2rem;
+  --small: 0.82rem;
+  --body: 0.9rem;
+  --gap: 1rem;
+  --tight: 0.5rem;
+  --pad: 1.25rem;
+  --shadow: 0 1px 2px #10291805;
+  --fast: 155ms;
+  --normal: 220ms;
+  --ease: cubic-bezier(0.2, 0.75, 0.25, 1);
+  --focus: #118456;
+  --bar: 4.18rem;
+  --nav: 16.375rem;
+}
+html:has(.nf-home) {
+  font-size: clamp(14px, 0.957vw, 18px);
+}
+@media (min-width: 1200px) and (max-width: 1350px) {
+  html:has(.nf-home) {
+    font-size: 13.5px;
+  }
+}
+.nf-shell,
+.nf-dialog {
+  font-size: var(--body);
+  line-height: 1.4;
+  letter-spacing: -0.016em;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.nf-shell {
+  min-height: 100dvh;
+  padding-left: var(--nav);
+  background: var(--canvas);
+  transition: padding-left var(--normal) var(--ease);
+}
+.nf-shell :focus-visible,
+.nf-dialog :focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.nf-shell button:enabled,
+.nf-dialog button:enabled,
+.nf-shell select {
+  cursor: pointer;
+}
+:is(.nf-menu, .nf-top, .nf-dashboard, .nf-dialog, .nf-update) button,
+.nf-button {
+  transition:
+    background-color var(--fast),
+    color var(--fast),
+    border-color var(--fast),
+    box-shadow var(--fast),
+    transform var(--fast) var(--ease);
+}
+:is(.nf-menu, .nf-top, .nf-dashboard, .nf-dialog) button:enabled:active {
+  transform: scale(0.985);
+}
+:is(.nf-shell, .nf-dialog) .lucide {
+  width: var(--icon);
+  height: var(--icon);
+  stroke-width: 1.85;
+  flex: none;
+}
+.nf-skip {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  background: white;
+  padding: 1rem;
+  z-index: 100;
+}
+.nf-skip:focus {
+  top: 1rem;
+}
+.nf-between,
+.nf-option,
+.nf-button,
+.nf-icon,
+.nf-link {
+  display: flex;
+  align-items: center;
+  gap: var(--tight);
+}
+.nf-between {
+  justify-content: space-between;
+}
+.nf-button,
+.nf-icon {
+  justify-content: center;
+  border-radius: var(--corner);
+  flex-shrink: 0;
+}
+.nf-button {
+  display: inline-flex;
+  min-height: var(--control);
+  font-weight: var(--weight-label);
+  background: var(--surface);
+  border: 1px solid #d9dfdb;
+  box-shadow: 0 2px 4px #16341f09;
+  padding: 0.52rem 0.95rem;
+  font-size: 0.86rem;
+  letter-spacing: -0.024em;
+}
+.nf-button.primary {
+  background: var(--emerald);
+  color: white;
+  border-color: #064529;
+  box-shadow: 0 2px 4px #11493016;
+}
+.nf-button .lucide {
+  width: 1.1rem;
+  height: 1.1rem;
+  stroke-width: 2.1;
+}
+.nf-icon {
+  width: 2.25rem;
+  height: 2.25rem;
+}
+.nf-icon:hover,
+.nf-button:hover,
+.nf-option:enabled:hover,
+.nf-profile:hover,
+.nf-workspace:hover,
+.nf-search:hover {
+  background: #eff5f1;
+}
+.nf-button.primary:hover {
+  background: var(--hover);
+}
+.nf-link {
+  color: var(--emerald);
+  font-weight: 560;
+  font-size: 0.785rem;
+  gap: 0.2rem;
+  min-height: 1.55rem;
+}
+.nf-link .lucide {
+  width: 0.95rem;
+  height: 0.95rem;
+}
+.nf-link:hover {
+  text-decoration: underline;
+}
+.nf-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  letter-spacing: -0.045em;
+  font-size: 1.76rem;
+  font-weight: 670;
+}
+.nf-brand svg {
+  width: 2.38rem;
+  height: auto;
+}
+.nf-sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: var(--nav);
+  z-index: 30;
+  background: var(--forest-ink);
+  transition: width var(--normal) var(--ease);
+}
+.nf-collapsed {
+  --nav: 4.8rem;
+}
+.nf-menu {
+  --focus: #83f6ae;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  color: #fbfffd;
+  background: var(--forest-ink);
+  padding: 0 0.875rem;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.nf-logo-button,
+.nf-tenant,
+.nf-foot,
+.nf-group button {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  flex: none;
+  width: 100%;
+}
+.nf-logo-button {
+  justify-content: space-between;
+  padding: 0.2rem 0.93rem 0;
+  height: 5.18rem;
+}
+.nf-logo-button > .lucide {
+  width: 1rem;
+}
+.nf-tenant {
+  height: 4.25rem;
+  background: #ffffff0b;
+  border: 1px solid #ffffff0c;
+  border-radius: 0.85rem;
+  padding: 0 1.1rem;
+  gap: 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.nf-tenant > .lucide:first-child {
+  width: 1.5rem;
+  height: 1.5rem;
+  stroke-width: 1.6;
+}
+.nf-tenant > span,
+.nf-foot > span,
+.nf-profile > span,
+.nf-workspace strong {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.nf-tenant small,
+.nf-foot small {
+  display: block;
+  color: #d3dfdb;
+  font-size: 0.81rem;
+  font-weight: 400;
+  margin-top: 0.17rem;
+}
+.nf-tenant > .lucide:last-child,
+.nf-foot > .lucide:last-child {
+  margin-left: auto;
+}
+.nf-menu nav {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #ffffff30 transparent;
+  padding-top: 0.9rem;
+  padding-bottom: 0.85rem;
+}
+.nf-group {
+  padding-bottom: 0.35rem;
+  margin-bottom: 0.07rem;
+  border-bottom: 1px solid #ffffff10;
+}
+.nf-group:last-child {
+  border: 0;
+}
+.nf-group-title {
+  color: #d5e1dc;
+  font-size: 0.87rem;
+  font-weight: 480;
+  padding: 0.32rem 0.85rem 0.46rem;
+}
+.nf-group button {
+  gap: 1.18rem;
+  border-radius: var(--corner);
+  color: #f5faf6;
+  height: 2.31rem;
+  padding: 0 1.2rem;
+  font-size: 0.94rem;
+  letter-spacing: -0.018em;
+}
+.nf-group button .lucide {
+  width: 1.3rem;
+  height: 1.3rem;
+  stroke-width: 1.6;
+}
+.nf-menu button:hover:enabled {
+  background-color: #ffffff12;
+}
+.nf-menu button:focus-visible {
+  outline-offset: -3px;
+}
+.nf-group button[aria-current] {
+  background: #125439;
+  color: white;
+  font-weight: 550;
+  animation: nf-active var(--normal) var(--ease);
+}
+.nf-group button:disabled {
+  color: #e3ebe7;
+}
+.nf-group button small {
+  margin-left: auto;
+  font-size: 0.68rem;
+  background: #ffffff30;
+  padding: 0.15rem 0.42rem;
+  border-radius: 0.48rem;
+}
+.nf-foot {
+  width: calc(100% - 1rem);
+  margin: 0.8rem 0.5rem 1.57rem;
+  gap: 0.8rem;
+  border-top: 1px solid #ffffff20;
+  padding: 1rem 0;
+  font-weight: 610;
+  font-size: 0.79rem;
+}
+.nf-foot small {
+  font-size: 0.7rem;
+  white-space: normal;
+}
+.nf-foot > .lucide {
+  width: 0.98rem;
+}
+.compact :is(.nf-tenant, .nf-foot, .nf-logo-button, .nf-group button) {
+  padding: 0;
+  justify-content: center;
+}
+.compact .nf-logo-button svg {
+  width: 1.4rem;
+  height: 1.4rem;
+}
+.compact .nf-group {
+  margin: 0.3rem 0;
+}
+.compact .nf-tenant {
+  height: 3rem;
+}
+.compact .nf-foot {
+  width: 100%;
+  margin: 0;
+  height: 5rem;
+}
+.nf-top {
+  background: #fffffffa;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  height: var(--bar);
+  padding: 0 1.65rem 0 2.3rem;
+  border-bottom: 1px solid var(--line);
+}
+.nf-workspace,
+.nf-search,
+.nf-profile,
+.nf-tools {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  white-space: nowrap;
+}
+.nf-workspace,
+.nf-search {
+  height: 2.45rem;
+  background: white;
+  border-radius: 0.6rem;
+  box-shadow: 0 1px 4px #102a1906;
+  border: 1px solid #e1e5e2;
+  font-size: 0.88rem;
+}
+.nf-workspace {
+  gap: 1rem;
+  max-width: 17rem;
+  font-weight: 560;
+  padding: 0 0.64rem;
+}
+.nf-workspace strong {
+  font-weight: 640;
+}
+.nf-search {
+  flex: 1;
+  max-width: 35.6rem;
+  padding: 0 0.62rem 0 0.85rem;
+  border-color: #d6ddd8;
+  font-size: 0.855rem;
+}
+.nf-search span {
+  text-overflow: ellipsis;
+  overflow: hidden;
+  margin-right: auto;
+  padding: 0 0.85rem;
+}
+.nf-search kbd {
+  background: #f0f2f1;
+  border-radius: 0.31rem;
+  margin-left: 0.22rem;
+  width: 2rem;
+  line-height: 1.58rem;
+  font: inherit;
+  padding: 0.18rem 0;
+}
+.nf-tools {
+  gap: 1.1rem;
+}
+.nf-tools > .nf-icon {
+  width: 3.35rem;
+  position: relative;
+  border-radius: 0;
+  border-right: 1px solid var(--line);
+  padding-right: 1.05rem;
+  height: 2rem;
+}
+.nf-tools > .nf-icon > .lucide {
+  width: 1.4rem;
+  height: 1.4rem;
+}
+.nf-tools i {
+  position: absolute;
+  top: 0;
+  right: 1.08rem;
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+  background: var(--success);
+  border: 2px solid white;
+}
+.nf-profile {
+  gap: 0.72rem;
+  font-weight: 640;
+  text-align: left;
+  border-radius: 0.7rem;
+  padding: 0.25rem;
+  max-width: 14rem;
+}
+.nf-profile > b {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--emerald);
+  color: white;
+  font-weight: 540;
+  font-size: 1.05rem;
+  width: 2.63rem;
+  height: 2.63rem;
+  flex: none;
+}
+.nf-profile small {
+  display: block;
+  font-weight: 420;
+  font-size: 0.8rem;
+  color: #37433d;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.nf-profile > .lucide {
+  margin-left: 0.28rem;
+}
+.nf-top .nav-trigger {
+  display: none;
+}
+.nf-module {
+  margin: auto;
+  max-width: 86rem;
+  padding: 1.5rem 2rem;
+}
+.nf-unavailable {
+  color: var(--muted);
+  text-align: center;
+  padding: 2.75rem 1rem;
+  font-size: 0.875rem;
+}
+.nf-section-head {
+  padding-block: 0.5rem;
+}
+.nf-module-title {
+  font-size: 1.875rem;
+  line-height: 1.16;
+  letter-spacing: -0.04em;
+  font-weight: 570;
+  color: var(--ink);
+}
+.nf-module button:enabled {
+  transition:
+    background-color var(--fast),
+    border-color var(--fast),
+    transform var(--fast);
+}
+.nf-module button:enabled:active {
+  transform: translateY(1px);
+}
+.nf-module > :first-child {
+  animation: nf-enter var(--normal) var(--ease);
+}
+.nf-module :where(input, select, textarea) {
+  min-width: 0;
+}
+.nf-module .lucide {
+  stroke-width: 1.75;
+}
+.nf-module .font-semibold {
+  font-weight: 560;
+}
+/* Native modal dialogs retain focus, Escape and background inertness. */
+html:has(.nf-dialog[open]) {
+  overflow: hidden;
+}
+.nf-dialog {
+  margin: auto;
+  border: 0;
+  border-radius: 1rem;
+  max-height: min(80dvh, 45rem);
+  width: min(30rem, 94vw);
+  max-width: 100vw;
+  box-shadow: 0 25px 100px #02140e30;
+  background: white;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+.nf-dialog[open] {
+  animation: nf-enter var(--normal) var(--ease);
+}
+.nf-dialog::backdrop {
+  background: #071d1859;
+  animation: nf-active var(--fast) ease-out;
+}
+.dialog-inner {
+  padding: 1.18rem;
+}
+.dialog-heading {
+  padding-bottom: 0.8rem;
+}
+.nf-dialog h2 {
+  font-size: 1.22rem;
+  font-weight: 680;
+  letter-spacing: -0.035em;
+}
+.nf-note,
+.nf-alert-row p,
+.nf-alert-row time {
+  display: block;
+  font-size: 0.86rem;
+  color: var(--muted);
+  margin: 0.4rem 0 0.8rem;
+  line-height: 1.55;
+}
+.nf-alert-row {
+  border-top: 1px solid var(--line);
+  padding: 0.85rem 0.2rem 0.3rem;
+}
+.nf-option {
+  text-align: left;
+  border-radius: var(--corner);
+  width: 100%;
+  padding: 0.8rem 0.5rem;
+  gap: 0.85rem;
+  font-weight: 560;
+}
+.nf-option > :last-child {
+  margin-left: auto;
+}
+.nf-option small {
+  color: var(--muted);
+}
+.nf-search-input {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--line);
+  padding: 0.7rem 0.8rem;
+}
+.nf-search-input input {
+  width: 100%;
+  min-width: 0;
+}
+.nf-search-input:focus-within {
+  box-shadow: 0 0 0 2px var(--focus);
+}
+.nf-search-input input:focus-visible {
+  outline: 0;
+}
+.nf-dialog:is(.rail-dialog, .nav-dialog) {
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0 0 0 auto;
+  border-radius: 0;
+  width: min(26rem, 100vw);
+}
+.nf-dialog.nav-dialog {
+  margin: 0 auto 0 0;
+  width: min(19rem, 88vw);
+}
+:is(.rail-dialog, .nav-dialog) .dialog-inner {
+  height: 100%;
+  padding: 0;
+}
+.rail-dialog[open],
+.nav-dialog[open] {
+  animation: nf-drawer var(--normal) var(--ease);
+}
+.nav-dialog {
+  --slide: -1.5rem;
+}
+@keyframes nf-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+@keyframes nf-active {
+  from {
+    opacity: 0.55;
+  }
+}
+@keyframes nf-drawer {
+  from {
+    opacity: 0;
+    transform: translateX(var(--slide, 1.5rem));
+  }
+}
+@media (max-height: 820px) {
+  .nf-logo-button {
+    height: 4.38rem;
+  }
+  .nf-tenant {
+    height: 3.9rem;
+  }
+  .nf-menu nav {
+    padding-top: 0.4rem;
+  }
+  .nf-group button {
+    height: 2.15rem;
+  }
+  .nf-foot {
+    margin: 0.1rem 0.5rem 0.5rem;
+    padding: 0.65rem 0;
+  }
+}
+@media (max-width: 1420px) {
+  .nf-shell:not(.nf-home, .nf-collapsed) {
+    --nav: 14rem;
+  }
+  .nf-top {
+    padding-left: 1.4rem;
+    padding-right: 1rem;
+  }
+  .nf-tools {
+    gap: 0.65rem;
+  }
+  .nf-search {
+    max-width: 31rem;
+  }
+}
+@media (max-width: 1199px) {
+  .nf-shell:not(.nf-collapsed) {
+    --nav: 14.4rem;
+  }
+  .nf-top .nf-workspace span,
+  .nf-search kbd {
+    display: none;
+  }
+  .nf-top .nf-search {
+    max-width: none;
+  }
+  .nf-top .nf-profile {
+    max-width: 11.5rem;
+  }
+  .nf-tools > .nf-icon {
+    width: 2.5rem;
+    padding-right: 0.5rem;
+  }
+  .nf-tools i {
+    right: 0.5rem;
+  }
+}
+@media (max-width: 1023px) {
+  html:has(.nf-home) {
+    font-size: 16px;
+  }
+  .nf-shell {
+    padding-left: 0;
+  }
+  .nf-sidebar {
+    display: none;
+  }
+  .nf-top {
+    padding: 0 1rem;
+    gap: 0.7rem;
+  }
+  .nf-top .nav-trigger {
+    display: flex;
+  }
+  .nf-profile span,
+  .nf-profile > .lucide {
+    display: none;
+  }
+  .nf-module {
+    padding: 1rem;
+  }
+}
+@media (max-width: 650px) {
+  :root {
+    --bar: 3.9rem;
+  }
+  .nf-top {
+    padding: 0 0.68rem;
+    gap: 0.28rem;
+  }
+  .nf-top .nf-search {
+    flex: 0 0 2.375rem;
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+    justify-content: center;
+    margin-left: auto;
+  }
+  .nf-search span,
+  .nf-tools > .nf-icon:first-child[aria-label='Shortcuts'] {
+    display: none;
+  }
+  .nf-tools {
+    gap: 0.36rem;
+  }
+  .nf-tools > .nf-icon {
+    border: 0;
+    padding: 0;
+    width: 2.35rem;
+  }
+  .nf-tools i {
+    right: 0.19rem;
+  }
+  .nf-profile > b {
+    width: 2.17rem;
+    height: 2.17rem;
+    font-size: 0.9rem;
+  }
+  .nf-workspace {
+    border: 0;
+    box-shadow: none;
+    gap: 0.25rem;
+    max-width: 38vw;
+    padding: 0 0.25rem;
+  }
+  .nf-workspace strong {
+    font-size: 1rem;
+  }
+  .nf-tools > .nf-icon > .lucide {
+    width: 1.24rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after,
+  dialog::backdrop {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Preserve the existing confirmation card in the browser top layer, including nested drawers. */
+.nf-confirm-delete {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(28rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  overflow-y: auto;
+  color: var(--ink);
+}
+.nf-confirm-delete::backdrop {
+  background: rgb(16 23 20 / 50%);
+  backdrop-filter: blur(1px);
+}
+html:has(.nf-confirm-delete[open]) { overflow: hidden; }

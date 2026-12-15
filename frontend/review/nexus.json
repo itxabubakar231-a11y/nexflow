@@ -1,0 +1,911 @@
+{
+  "workspace": "00000000-0000-4000-8000-000000000004",
+  "routes": {
+    "/api/sales/pipeline": {
+      "analytics": {
+        "conversion_rate": 100.0,
+        "currency": "USD",
+        "deals_by_stage": {
+          "Contacted": 0,
+          "Interested": 0,
+          "Lost": 0,
+          "Negotiation": 1,
+          "New": 0,
+          "Won": 2
+        },
+        "lost_deals_count": 0,
+        "pipeline_value_by_stage": {
+          "Contacted": 0.0,
+          "Interested": 0.0,
+          "Lost": 0.0,
+          "Negotiation": 15000.0,
+          "New": 0.0,
+          "Won": 36000.0
+        },
+        "total_active_opportunities": 1,
+        "total_active_pipeline_value": 15000.0,
+        "won_deal_value": 36000.0,
+        "won_deals_count": 2
+      },
+      "meta": {
+        "total": 3,
+        "total_all": 3
+      },
+      "opportunities": [
+        {
+          "assigned_to": "",
+          "company_name": "Orbit Freight",
+          "contact_name": "Nadia Kim",
+          "created_at": "2026-12-14T22:55:04Z",
+          "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+          "email": "",
+          "estimated_value": 12000.0,
+          "expected_close_date": null,
+          "follow_up_date": null,
+          "id": "3f84a8db-60fc-49bb-8c6b-805a3da27dac",
+          "notes": "",
+          "phone": "",
+          "source": "Referral",
+          "status": "Won",
+          "title": "Service plan",
+          "updated_at": "2026-12-14T22:55:04Z",
+          "workspace_id": "00000000-0000-4000-8000-000000000004"
+        },
+        {
+          "assigned_to": "",
+          "company_name": "Orbit Freight",
+          "contact_name": "Nadia Kim",
+          "created_at": "2026-12-14T22:55:04Z",
+          "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+          "email": "",
+          "estimated_value": 24000.0,
+          "expected_close_date": null,
+          "follow_up_date": null,
+          "id": "77a3090d-0f13-4339-8566-c02a8f99808b",
+          "notes": "",
+          "phone": "",
+          "source": "Referral",
+          "status": "Won",
+          "title": "Fleet rollout",
+          "updated_at": "2026-12-14T22:55:04Z",
+          "workspace_id": "00000000-0000-4000-8000-000000000004"
+        },
+        {
+          "assigned_to": "",
+          "company_name": "Verve Analytics",
+          "contact_name": "Maya Lin",
+          "created_at": "2026-12-14T22:55:04Z",
+          "customer_id": "f091f641-707b-4a37-afa4-3ed12759869d",
+          "email": "",
+          "estimated_value": 15000.0,
+          "expected_close_date": null,
+          "follow_up_date": null,
+          "id": "9a84b206-cc28-4014-928a-7b4d32af796e",
+          "notes": "",
+          "phone": "",
+          "source": "Referral",
+          "status": "Negotiation",
+          "title": "Data platform",
+          "updated_at": "2026-12-14T22:55:04Z",
+          "workspace_id": "00000000-0000-4000-8000-000000000004"
+        }
+      ],
+      "stages": [
+        {
+          "count": 0,
+          "items": [],
+          "status": "New",
+          "total_value": 0.0
+        },
+        {
+          "count": 0,
+          "items": [],
+          "status": "Contacted",
+          "total_value": 0.0
+        },
+        {
+          "count": 0,
+          "items": [],
+          "status": "Interested",
+          "total_value": 0.0
+        },
+        {
+          "count": 1,
+          "items": [
+            {
+              "assigned_to": "",
+              "company_name": "Verve Analytics",
+              "contact_name": "Maya Lin",
+              "created_at": "2026-12-14T22:55:04Z",
+              "customer_id": "f091f641-707b-4a37-afa4-3ed12759869d",
+              "email": "",
+              "estimated_value": 15000.0,
+              "expected_close_date": null,
+              "follow_up_date": null,
+              "id": "9a84b206-cc28-4014-928a-7b4d32af796e",
+              "notes": "",
+              "phone": "",
+              "source": "Referral",
+              "status": "Negotiation",
+              "title": "Data platform",
+              "updated_at": "2026-12-14T22:55:04Z",
+              "workspace_id": "00000000-0000-4000-8000-000000000004"
+            }
+          ],
+          "status": "Negotiation",
+          "total_value": 15000.0
+        },
+        {
+          "count": 2,
+          "items": [
+            {
+              "assigned_to": "",
+              "company_name": "Orbit Freight",
+              "contact_name": "Nadia Kim",
+              "created_at": "2026-12-14T22:55:04Z",
+              "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+              "email": "",
+              "estimated_value": 12000.0,
+              "expected_close_date": null,
+              "follow_up_date": null,
+              "id": "3f84a8db-60fc-49bb-8c6b-805a3da27dac",
+              "notes": "",
+              "phone": "",
+              "source": "Referral",
+              "status": "Won",
+              "title": "Service plan",
+              "updated_at": "2026-12-14T22:55:04Z",
+              "workspace_id": "00000000-0000-4000-8000-000000000004"
+            },
+            {
+              "assigned_to": "",
+              "company_name": "Orbit Freight",
+              "contact_name": "Nadia Kim",
+              "created_at": "2026-12-14T22:55:04Z",
+              "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+              "email": "",
+              "estimated_value": 24000.0,
+              "expected_close_date": null,
+              "follow_up_date": null,
+              "id": "77a3090d-0f13-4339-8566-c02a8f99808b",
+              "notes": "",
+              "phone": "",
+              "source": "Referral",
+              "status": "Won",
+              "title": "Fleet rollout",
+              "updated_at": "2026-12-14T22:55:04Z",
+              "workspace_id": "00000000-0000-4000-8000-000000000004"
+            }
+          ],
+          "status": "Won",
+          "total_value": 36000.0
+        },
+        {
+          "count": 0,
+          "items": [],
+          "status": "Lost",
+          "total_value": 0.0
+        }
+      ]
+    },
+    "/api/customers/99ff3c87-e6e9-44d5-aa62-ef2a22341a57": {
+      "data": {
+        "customer": {
+          "address": "",
+          "company_name": "Orbit Freight",
+          "created_at": "2026-12-14T22:55:04Z",
+          "customer_type": "Enterprise",
+          "email": "",
+          "full_name": "Nadia Kim",
+          "id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+          "notes": "",
+          "phone": "",
+          "status": "Active",
+          "updated_at": "2026-12-14T22:55:04Z",
+          "website": "",
+          "workspace_id": "00000000-0000-4000-8000-000000000004"
+        },
+        "follow_ups": [],
+        "interactions": [],
+        "leads": [
+          {
+            "assigned_to": "",
+            "company_name": "Orbit Freight",
+            "contact_name": "Nadia Kim",
+            "created_at": "2026-12-14T22:55:04Z",
+            "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+            "email": "",
+            "estimated_value": 12000.0,
+            "expected_close_date": null,
+            "follow_up_date": null,
+            "id": "3f84a8db-60fc-49bb-8c6b-805a3da27dac",
+            "notes": "",
+            "phone": "",
+            "source": "Referral",
+            "status": "Won",
+            "title": "Service plan",
+            "updated_at": "2026-12-14T22:55:04Z",
+            "workspace_id": "00000000-0000-4000-8000-000000000004"
+          },
+          {
+            "assigned_to": "",
+            "company_name": "Orbit Freight",
+            "contact_name": "Nadia Kim",
+            "created_at": "2026-12-14T22:55:04Z",
+            "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+            "email": "",
+            "estimated_value": 24000.0,
+            "expected_close_date": null,
+            "follow_up_date": null,
+            "id": "77a3090d-0f13-4339-8566-c02a8f99808b",
+            "notes": "",
+            "phone": "",
+            "source": "Referral",
+            "status": "Won",
+            "title": "Fleet rollout",
+            "updated_at": "2026-12-14T22:55:04Z",
+            "workspace_id": "00000000-0000-4000-8000-000000000004"
+          }
+        ]
+      }
+    },
+    "/api/projects/574a14ff-71a8-4ed7-b2be-efafe255d206": {
+      "data": {
+        "activities": [],
+        "customer": {
+          "address": "",
+          "company_name": "Orbit Freight",
+          "created_at": "2026-12-14T22:55:04Z",
+          "customer_type": "Enterprise",
+          "email": "",
+          "full_name": "Nadia Kim",
+          "id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+          "notes": "",
+          "phone": "",
+          "status": "Active",
+          "updated_at": "2026-12-14T22:55:04Z",
+          "website": "",
+          "workspace_id": "00000000-0000-4000-8000-000000000004"
+        },
+        "opportunity": {
+          "assigned_to": "",
+          "company_name": "Orbit Freight",
+          "contact_name": "Nadia Kim",
+          "created_at": "2026-12-14T22:55:04Z",
+          "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+          "email": "",
+          "estimated_value": 24000.0,
+          "expected_close_date": null,
+          "follow_up_date": null,
+          "id": "77a3090d-0f13-4339-8566-c02a8f99808b",
+          "notes": "",
+          "phone": "",
+          "source": "Referral",
+          "status": "Won",
+          "title": "Fleet rollout",
+          "updated_at": "2026-12-14T22:55:04Z",
+          "workspace_id": "00000000-0000-4000-8000-000000000004"
+        },
+        "project": {
+          "budget": 24000.0,
+          "company_name": "Orbit Freight",
+          "created_at": "2026-12-14T22:55:04Z",
+          "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+          "customer_name": "Nadia Kim",
+          "deadline": "2026-12-28",
+          "description": "",
+          "id": "574a14ff-71a8-4ed7-b2be-efafe255d206",
+          "is_delayed": false,
+          "name": "Driver portal",
+          "notes": "",
+          "opportunity_id": "77a3090d-0f13-4339-8566-c02a8f99808b",
+          "priority": "High",
+          "progress_percentage": 50,
+          "start_date": "2026-11-01",
+          "status": "In Progress",
+          "updated_at": "2026-12-14T22:55:04Z",
+          "workspace_id": "00000000-0000-4000-8000-000000000004"
+        },
+        "task_summary": {
+          "completed_tasks": 1,
+          "progress_source": "tasks",
+          "tasks_module_ready": true,
+          "total_tasks": 2
+        },
+        "tasks": [
+          {
+            "assigned_to": null,
+            "completed_at": "2026-11-15T09:00:00Z",
+            "created_at": "2026-12-14T22:55:04Z",
+            "customer_id": null,
+            "description": "",
+            "due_date": "2026-12-21",
+            "id": "ca96a8e9-382f-4569-8416-a9a8127e3331",
+            "is_overdue": false,
+            "priority": "High",
+            "project_id": "574a14ff-71a8-4ed7-b2be-efafe255d206",
+            "start_date": "2026-11-12",
+            "status": "Completed",
+            "title": "Map depots",
+            "updated_at": "2026-12-14T22:55:04Z",
+            "workspace_id": "00000000-0000-4000-8000-000000000004"
+          },
+          {
+            "assigned_to": null,
+            "completed_at": null,
+            "created_at": "2026-12-14T22:55:04Z",
+            "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+            "description": "",
+            "due_date": "2026-12-21",
+            "id": "db2dd646-0c33-4b63-bbe3-39a27e8ff80c",
+            "is_overdue": false,
+            "priority": "High",
+            "project_id": "574a14ff-71a8-4ed7-b2be-efafe255d206",
+            "start_date": "2026-11-12",
+            "status": "In Review",
+            "title": "Review routes",
+            "updated_at": "2026-12-14T22:55:04Z",
+            "workspace_id": "00000000-0000-4000-8000-000000000004"
+          }
+        ]
+      }
+    },
+    "/api/sales/opportunities/77a3090d-0f13-4339-8566-c02a8f99808b": {
+      "data": {
+        "customer": {
+          "address": "",
+          "company_name": "Orbit Freight",
+          "created_at": "2026-12-14T22:55:04Z",
+          "customer_type": "Enterprise",
+          "email": "",
+          "full_name": "Nadia Kim",
+          "id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+          "notes": "",
+          "phone": "",
+          "status": "Active",
+          "updated_at": "2026-12-14T22:55:04Z",
+          "website": "",
+          "workspace_id": "00000000-0000-4000-8000-000000000004"
+        },
+        "follow_ups": [],
+        "interactions": [],
+        "linked_invoice": null,
+        "linked_project": {
+          "budget": 24000,
+          "created_at": "2026-12-14T22:55:04Z",
+          "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+          "deadline": "2026-12-28",
+          "description": "",
+          "id": "574a14ff-71a8-4ed7-b2be-efafe255d206",
+          "name": "Driver portal",
+          "notes": "",
+          "opportunity_id": "77a3090d-0f13-4339-8566-c02a8f99808b",
+          "priority": "High",
+          "progress_percentage": 50,
+          "start_date": "2026-11-01",
+          "status": "In Progress",
+          "updated_at": "2026-12-14T22:55:04Z",
+          "workspace_id": "00000000-0000-4000-8000-000000000004"
+        },
+        "opportunity": {
+          "assigned_to": "",
+          "company_name": "Orbit Freight",
+          "contact_name": "Nadia Kim",
+          "created_at": "2026-12-14T22:55:04Z",
+          "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+          "email": "",
+          "estimated_value": 24000.0,
+          "expected_close_date": null,
+          "follow_up_date": null,
+          "id": "77a3090d-0f13-4339-8566-c02a8f99808b",
+          "notes": "",
+          "phone": "",
+          "source": "Referral",
+          "status": "Won",
+          "title": "Fleet rollout",
+          "updated_at": "2026-12-14T22:55:04Z",
+          "workspace_id": "00000000-0000-4000-8000-000000000004"
+        }
+      }
+    },
+    "/api/tasks/db2dd646-0c33-4b63-bbe3-39a27e8ff80c": {
+      "data": {
+        "customer": {
+          "address": "",
+          "company_name": "Orbit Freight",
+          "created_at": "2026-12-14T22:55:04Z",
+          "customer_type": "Enterprise",
+          "email": "",
+          "full_name": "Nadia Kim",
+          "id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+          "notes": "",
+          "phone": "",
+          "status": "Active",
+          "updated_at": "2026-12-14T22:55:04Z",
+          "website": "",
+          "workspace_id": "00000000-0000-4000-8000-000000000004"
+        },
+        "project": {
+          "budget": 24000,
+          "created_at": "2026-12-14T22:55:04Z",
+          "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+          "deadline": "2026-12-28",
+          "description": "",
+          "id": "574a14ff-71a8-4ed7-b2be-efafe255d206",
+          "name": "Driver portal",
+          "notes": "",
+          "opportunity_id": "77a3090d-0f13-4339-8566-c02a8f99808b",
+          "priority": "High",
+          "progress_percentage": 50,
+          "start_date": "2026-11-01",
+          "status": "In Progress",
+          "updated_at": "2026-12-14T22:55:04Z",
+          "workspace_id": "00000000-0000-4000-8000-000000000004"
+        },
+        "task": {
+          "assigned_to": null,
+          "company_name": "Orbit Freight",
+          "completed_at": null,
+          "created_at": "2026-12-14T22:55:04Z",
+          "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+          "customer_name": "Nadia Kim",
+          "description": "",
+          "due_date": "2026-12-21",
+          "id": "db2dd646-0c33-4b63-bbe3-39a27e8ff80c",
+          "is_overdue": false,
+          "priority": "High",
+          "project_id": "574a14ff-71a8-4ed7-b2be-efafe255d206",
+          "project_name": "Driver portal",
+          "start_date": "2026-11-12",
+          "status": "In Review",
+          "title": "Review routes",
+          "updated_at": "2026-12-14T22:55:04Z",
+          "workspace_id": "00000000-0000-4000-8000-000000000004"
+        }
+      }
+    }
+  },
+  "rows": {
+    "customer": [
+      {
+        "address": "",
+        "company_name": "Orbit Freight",
+        "created_at": "2026-12-14T22:55:04Z",
+        "customer_type": "Enterprise",
+        "email": "",
+        "full_name": "Nadia Kim",
+        "id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+        "notes": "",
+        "phone": "",
+        "status": "Active",
+        "updated_at": "2026-12-14T22:55:04Z",
+        "website": "",
+        "workspace_id": "00000000-0000-4000-8000-000000000004"
+      },
+      {
+        "address": "",
+        "company_name": "Verve Analytics",
+        "created_at": "2026-12-14T22:55:04Z",
+        "customer_type": "Enterprise",
+        "email": "",
+        "full_name": "Maya Lin",
+        "id": "f091f641-707b-4a37-afa4-3ed12759869d",
+        "notes": "",
+        "phone": "",
+        "status": "Active",
+        "updated_at": "2026-12-14T22:55:04Z",
+        "website": "",
+        "workspace_id": "00000000-0000-4000-8000-000000000004"
+      }
+    ],
+    "deal": [
+      {
+        "assigned_to": "",
+        "company_name": "Orbit Freight",
+        "contact_name": "Nadia Kim",
+        "created_at": "2026-12-14T22:55:04Z",
+        "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+        "email": "",
+        "estimated_value": 12000.0,
+        "expected_close_date": null,
+        "follow_up_date": null,
+        "id": "3f84a8db-60fc-49bb-8c6b-805a3da27dac",
+        "notes": "",
+        "phone": "",
+        "source": "Referral",
+        "status": "Won",
+        "title": "Service plan",
+        "updated_at": "2026-12-14T22:55:04Z",
+        "workspace_id": "00000000-0000-4000-8000-000000000004"
+      },
+      {
+        "assigned_to": "",
+        "company_name": "Orbit Freight",
+        "contact_name": "Nadia Kim",
+        "created_at": "2026-12-14T22:55:04Z",
+        "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+        "email": "",
+        "estimated_value": 24000.0,
+        "expected_close_date": null,
+        "follow_up_date": null,
+        "id": "77a3090d-0f13-4339-8566-c02a8f99808b",
+        "notes": "",
+        "phone": "",
+        "source": "Referral",
+        "status": "Won",
+        "title": "Fleet rollout",
+        "updated_at": "2026-12-14T22:55:04Z",
+        "workspace_id": "00000000-0000-4000-8000-000000000004"
+      },
+      {
+        "assigned_to": "",
+        "company_name": "Verve Analytics",
+        "contact_name": "Maya Lin",
+        "created_at": "2026-12-14T22:55:04Z",
+        "customer_id": "f091f641-707b-4a37-afa4-3ed12759869d",
+        "email": "",
+        "estimated_value": 15000.0,
+        "expected_close_date": null,
+        "follow_up_date": null,
+        "id": "9a84b206-cc28-4014-928a-7b4d32af796e",
+        "notes": "",
+        "phone": "",
+        "source": "Referral",
+        "status": "Negotiation",
+        "title": "Data platform",
+        "updated_at": "2026-12-14T22:55:04Z",
+        "workspace_id": "00000000-0000-4000-8000-000000000004"
+      }
+    ],
+    "project": [
+      {
+        "budget": 12000.0,
+        "company_name": "Orbit Freight",
+        "created_at": "2026-12-14T22:55:04Z",
+        "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+        "customer_name": "Nadia Kim",
+        "deadline": "2026-12-28",
+        "description": "",
+        "id": "bd1fea35-9872-4756-a173-bb85c3b590fc",
+        "is_delayed": false,
+        "name": "API integration",
+        "notes": "",
+        "opportunity_id": "3f84a8db-60fc-49bb-8c6b-805a3da27dac",
+        "priority": "High",
+        "progress_percentage": 100,
+        "start_date": "2026-11-01",
+        "status": "Completed",
+        "task_summary": {
+          "completed_tasks": 0,
+          "progress_source": "manual",
+          "tasks_module_ready": false,
+          "total_tasks": 0
+        },
+        "updated_at": "2026-12-14T22:55:04Z",
+        "workspace_id": "00000000-0000-4000-8000-000000000004"
+      },
+      {
+        "budget": 24000.0,
+        "company_name": "Orbit Freight",
+        "created_at": "2026-12-14T22:55:04Z",
+        "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+        "customer_name": "Nadia Kim",
+        "deadline": "2026-12-28",
+        "description": "",
+        "id": "574a14ff-71a8-4ed7-b2be-efafe255d206",
+        "is_delayed": false,
+        "name": "Driver portal",
+        "notes": "",
+        "opportunity_id": "77a3090d-0f13-4339-8566-c02a8f99808b",
+        "priority": "High",
+        "progress_percentage": 50,
+        "start_date": "2026-11-01",
+        "status": "In Progress",
+        "task_summary": {
+          "completed_tasks": 1,
+          "progress_source": "tasks",
+          "tasks_module_ready": true,
+          "total_tasks": 2
+        },
+        "updated_at": "2026-12-14T22:55:04Z",
+        "workspace_id": "00000000-0000-4000-8000-000000000004"
+      }
+    ],
+    "task": [
+      {
+        "assigned_to": null,
+        "company_name": "Orbit Freight",
+        "completed_at": null,
+        "created_at": "2026-12-14T22:55:04Z",
+        "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+        "customer_name": "Nadia Kim",
+        "description": "",
+        "due_date": "2026-12-21",
+        "id": "db2dd646-0c33-4b63-bbe3-39a27e8ff80c",
+        "is_overdue": false,
+        "priority": "High",
+        "project_id": "574a14ff-71a8-4ed7-b2be-efafe255d206",
+        "project_name": "Driver portal",
+        "start_date": "2026-11-12",
+        "status": "In Review",
+        "title": "Review routes",
+        "updated_at": "2026-12-14T22:55:04Z",
+        "workspace_id": "00000000-0000-4000-8000-000000000004"
+      },
+      {
+        "assigned_to": null,
+        "company_name": "Orbit Freight",
+        "completed_at": "2026-11-15T09:00:00Z",
+        "created_at": "2026-12-14T22:55:04Z",
+        "customer_id": null,
+        "customer_name": "Nadia Kim",
+        "description": "",
+        "due_date": "2026-12-21",
+        "id": "ca96a8e9-382f-4569-8416-a9a8127e3331",
+        "is_overdue": false,
+        "priority": "High",
+        "project_id": "574a14ff-71a8-4ed7-b2be-efafe255d206",
+        "project_name": "Driver portal",
+        "start_date": "2026-11-12",
+        "status": "Completed",
+        "title": "Map depots",
+        "updated_at": "2026-12-14T22:55:04Z",
+        "workspace_id": "00000000-0000-4000-8000-000000000004"
+      }
+    ],
+    "invoice": [
+      {
+        "balance_due": 8000.0,
+        "company_name": "Orbit Freight",
+        "created_at": "2026-12-14T22:55:04Z",
+        "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+        "customer_name": "Nadia Kim",
+        "due_date": "2026-11-30",
+        "id": "044ab8b3-48fa-43e8-b7d6-fd55d875249f",
+        "invoice_number": "INV-1042",
+        "is_overdue": true,
+        "issue_date": "2026-11-01",
+        "notes": "",
+        "opportunity_id": null,
+        "paid_amount": 4000.0,
+        "project_id": "bd1fea35-9872-4756-a173-bb85c3b590fc",
+        "project_name": "API integration",
+        "status": "Partially Paid",
+        "subtotal": 12000.0,
+        "tax_amount": 0.0,
+        "tax_rate": 0.0,
+        "title": "Integration milestone",
+        "total_amount": 12000.0,
+        "updated_at": "2026-12-14T22:55:04Z",
+        "workspace_id": "00000000-0000-4000-8000-000000000004"
+      }
+    ]
+  },
+  "detail": {
+    "customer": {
+      "address": "",
+      "company_name": "Orbit Freight",
+      "created_at": "2026-12-14T22:55:04Z",
+      "customer_type": "Enterprise",
+      "email": "",
+      "full_name": "Nadia Kim",
+      "id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+      "notes": "",
+      "phone": "",
+      "status": "Active",
+      "updated_at": "2026-12-14T22:55:04Z",
+      "website": "",
+      "workspace_id": "00000000-0000-4000-8000-000000000004"
+    },
+    "invoice": {
+      "balance_due": 8000.0,
+      "company_name": "Orbit Freight",
+      "created_at": "2026-12-14T22:55:04Z",
+      "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+      "customer_name": "Nadia Kim",
+      "due_date": "2026-11-30",
+      "id": "044ab8b3-48fa-43e8-b7d6-fd55d875249f",
+      "invoice_number": "INV-1042",
+      "is_overdue": true,
+      "issue_date": "2026-11-01",
+      "notes": "",
+      "opportunity_id": null,
+      "paid_amount": 4000.0,
+      "project_id": "bd1fea35-9872-4756-a173-bb85c3b590fc",
+      "project_name": "API integration",
+      "status": "Partially Paid",
+      "subtotal": 12000.0,
+      "tax_amount": 0.0,
+      "tax_rate": 0.0,
+      "title": "Integration milestone",
+      "total_amount": 12000.0,
+      "updated_at": "2026-12-14T22:55:04Z",
+      "workspace_id": "00000000-0000-4000-8000-000000000004"
+    },
+    "items": [
+      {
+        "created_at": "2026-12-14T22:55:04Z",
+        "description": "Integration milestone",
+        "id": "d0e8df26-7bdc-40e2-a20b-c4c83c496ee2",
+        "invoice_id": "044ab8b3-48fa-43e8-b7d6-fd55d875249f",
+        "line_total": 12000.0,
+        "quantity": 1.0,
+        "sort_order": 0,
+        "unit_price": 12000.0,
+        "updated_at": "2026-12-14T22:55:04Z",
+        "workspace_id": "00000000-0000-4000-8000-000000000004"
+      }
+    ],
+    "opportunity": null,
+    "payments": [
+      {
+        "amount": 4000.0,
+        "created_at": "2026-12-14T22:55:04Z",
+        "id": "3209a2c4-31f6-4bbe-b04b-0518c00f73f7",
+        "invoice_id": "044ab8b3-48fa-43e8-b7d6-fd55d875249f",
+        "notes": "",
+        "payment_date": "2026-11-14",
+        "payment_method": "Bank Transfer",
+        "reference": "DEP-1042",
+        "updated_at": "2026-12-14T22:55:04Z",
+        "workspace_id": "00000000-0000-4000-8000-000000000004"
+      }
+    ],
+    "project": {
+      "budget": 12000,
+      "created_at": "2026-12-14T22:55:04Z",
+      "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+      "deadline": "2026-12-28",
+      "description": "",
+      "id": "bd1fea35-9872-4756-a173-bb85c3b590fc",
+      "name": "API integration",
+      "notes": "",
+      "opportunity_id": "3f84a8db-60fc-49bb-8c6b-805a3da27dac",
+      "priority": "High",
+      "progress_percentage": 100,
+      "start_date": "2026-11-01",
+      "status": "Completed",
+      "updated_at": "2026-12-14T22:55:04Z",
+      "workspace_id": "00000000-0000-4000-8000-000000000004"
+    }
+  },
+  "invoice": {
+    "balance_due": 8000.0,
+    "company_name": "Orbit Freight",
+    "created_at": "2026-12-14T22:55:04Z",
+    "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+    "customer_name": "Nadia Kim",
+    "due_date": "2026-11-30",
+    "id": "044ab8b3-48fa-43e8-b7d6-fd55d875249f",
+    "invoice_number": "INV-1042",
+    "is_overdue": true,
+    "issue_date": "2026-11-01",
+    "notes": "",
+    "opportunity_id": null,
+    "paid_amount": 4000.0,
+    "project_id": "bd1fea35-9872-4756-a173-bb85c3b590fc",
+    "project_name": "API integration",
+    "status": "Partially Paid",
+    "subtotal": 12000.0,
+    "tax_amount": 0.0,
+    "tax_rate": 0.0,
+    "title": "Integration milestone",
+    "total_amount": 12000.0,
+    "updated_at": "2026-12-14T22:55:04Z",
+    "workspace_id": "00000000-0000-4000-8000-000000000004"
+  },
+  "pulse": {
+    "alerts": [
+      {
+        "acknowledged_at": null,
+        "category": "financial",
+        "created_at": "2026-12-14T22:55:04Z",
+        "description": "Invoice INV-1042 for Orbit Freight is 15 day(s) past due (due 2026-11-30) with $8,000.00 unpaid.",
+        "due_date": "2026-11-30",
+        "fingerprint": "overdue_invoice:044ab8b3-48fa-43e8-b7d6-fd55d875249f",
+        "first_detected_at": "2026-12-14T22:55:04Z",
+        "id": "28a2c41b-82c1-49e8-b80e-25c8b8600d94",
+        "last_condition_active": true,
+        "last_detected_at": "2026-12-14T22:55:04Z",
+        "metric_value": "$8,000.00",
+        "module": "Financial Management",
+        "module_section": "finance",
+        "recommended_action": "Follow up with Orbit Freight on INV-1042 and record any partial or full payment in Financial Management.",
+        "record_id": "044ab8b3-48fa-43e8-b7d6-fd55d875249f",
+        "record_label": "INV-1042",
+        "record_type": "invoice",
+        "resolved_at": null,
+        "resolved_by": null,
+        "rule_code": "FINANCE_OVERDUE_INVOICE",
+        "severity": "Critical",
+        "status": "Active",
+        "title": "Overdue invoice INV-1042 ($8,000.00)",
+        "updated_at": "2026-12-14T22:55:04Z",
+        "why_it_matters": "$8,000.00 in expected cash inflow is delayed by 15 day(s), tightening short-term liquidity and increasing collection risk.",
+        "workspace_id": "00000000-0000-4000-8000-000000000004"
+      }
+    ],
+    "alerts_persistence_ready": true,
+    "currency": "USD",
+    "health": {
+      "band": "Healthy",
+      "max_score": 100,
+      "pillars": [
+        {
+          "factors": [
+            "1 overdue unpaid invoice(s) (-6 pts)"
+          ],
+          "key": "financial",
+          "label": "Financial Health",
+          "max_score": 25,
+          "score": 19,
+          "status": "Attention Needed"
+        },
+        {
+          "factors": [
+            "All active project timelines are on track."
+          ],
+          "key": "projects",
+          "label": "Project Delivery",
+          "max_score": 25,
+          "score": 25,
+          "status": "Healthy"
+        },
+        {
+          "factors": [
+            "Zero overdue tasks across active work."
+          ],
+          "key": "tasks",
+          "label": "Task Execution",
+          "max_score": 25,
+          "score": 25,
+          "status": "Healthy"
+        },
+        {
+          "factors": [
+            "Sales pipeline and customer follow-ups are up to date."
+          ],
+          "key": "sales_crm",
+          "label": "Pipeline & CRM",
+          "max_score": 25,
+          "score": 25,
+          "status": "Healthy"
+        }
+      ],
+      "score": 94,
+      "summary": "Overall health is Healthy (94/100) as of 2026-12-15 based on 1 detected operational check(s)."
+    },
+    "history": [],
+    "last_scanned_at": "2026-12-14T22:55:04Z",
+    "summary": {
+      "acknowledged_count": 0,
+      "active_count": 1,
+      "by_category": {
+        "crm": 0,
+        "financial": 1,
+        "projects": 0,
+        "sales": 0,
+        "tasks": 0
+      },
+      "by_severity": {
+        "Critical": 1,
+        "High": 0,
+        "Low": 0,
+        "Medium": 0
+      },
+      "dismissed_count": 0,
+      "resolved_count": 0,
+      "total_history": 1,
+      "total_open": 1
+    }
+  },
+  "questions": [
+    "Analyze my business performance this month.",
+    "Which invoices are overdue?",
+    "Summarize my sales pipeline.",
+    "Which projects need attention?",
+    "What tasks should I prioritize?",
+    "Compare my revenue and expenses.",
+    "Give me a summary of my business health."
+  ]
+}

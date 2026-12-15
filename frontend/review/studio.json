@@ -1,0 +1,1014 @@
+{
+  "workspace": "00000000-0000-4000-8000-000000000004",
+  "overview": {
+    "can_edit": true,
+    "persistence_ready": true,
+    "recent_executions": [
+      {
+        "action_results": [
+          {
+            "record_id": "46f2f23a-711a-44e0-bed9-af4cb83fbd11",
+            "status": "completed",
+            "step": 1,
+            "summary": "Created task 'Review balance on INV-1042'",
+            "type": "create_task"
+          },
+          {
+            "record_id": "b5dbdf86-940e-424f-9e1b-aa281a13eb92",
+            "status": "completed",
+            "step": 2,
+            "summary": "Scheduled follow-up 'Confirm payment date for INV-1042' for 2026-12-17",
+            "type": "create_follow_up"
+          }
+        ],
+        "branch_taken": "THEN",
+        "completed_at": "2026-12-15T02:48:00Z",
+        "condition_matched": true,
+        "created_at": "2026-12-15T02:46:00Z",
+        "error_message": null,
+        "event_key": "invoice.payment_status_changed:044ab8b3-48fa-43e8-b7d6-fd55d875249f:Partially Paid:4000.0",
+        "id": "4ad20709-0f3a-4b95-9faf-57695a60c5c6",
+        "is_manual": false,
+        "parent_execution_id": null,
+        "retry_count": 0,
+        "started_at": "2026-12-15T02:46:00Z",
+        "status": "Success",
+        "trigger_event": "invoice.payment_status_changed",
+        "trigger_payload": {
+          "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+          "invoice": {
+            "balance_due": 8000.0,
+            "company_name": "Orbit Freight",
+            "created_at": "2026-12-14T22:55:04Z",
+            "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+            "customer_name": "Nadia Kim",
+            "due_date": "2026-11-30",
+            "id": "044ab8b3-48fa-43e8-b7d6-fd55d875249f",
+            "invoice_number": "INV-1042",
+            "is_overdue": true,
+            "issue_date": "2026-11-01",
+            "notes": "",
+            "opportunity_id": null,
+            "paid_amount": 4000.0,
+            "project_id": "bd1fea35-9872-4756-a173-bb85c3b590fc",
+            "project_name": "API integration",
+            "status": "Partially Paid",
+            "subtotal": 12000.0,
+            "tax_amount": 0.0,
+            "tax_rate": 0.0,
+            "title": "Integration milestone",
+            "total_amount": 12000.0,
+            "updated_at": "2026-12-14T22:55:04Z",
+            "workspace_id": "00000000-0000-4000-8000-000000000004"
+          },
+          "invoice_id": "044ab8b3-48fa-43e8-b7d6-fd55d875249f",
+          "payment": {
+            "amount": 4000.0,
+            "created_at": "2026-12-14T22:55:04Z",
+            "id": "3209a2c4-31f6-4bbe-b04b-0518c00f73f7",
+            "invoice_id": "044ab8b3-48fa-43e8-b7d6-fd55d875249f",
+            "notes": "",
+            "payment_date": "2026-11-14",
+            "payment_method": "Bank Transfer",
+            "reference": "DEP-1042",
+            "updated_at": "2026-12-14T22:55:04Z",
+            "workspace_id": "00000000-0000-4000-8000-000000000004"
+          },
+          "project_id": "bd1fea35-9872-4756-a173-bb85c3b590fc"
+        },
+        "updated_at": "2026-12-15T02:48:00Z",
+        "workflow_id": "52ecc7ab-f6c3-4437-b75c-9908b335d441",
+        "workflow_name": "Invoice collection follow-up",
+        "workspace_id": "00000000-0000-4000-8000-000000000004"
+      },
+      {
+        "action_results": [
+          {
+            "status": "awaiting_confirmation",
+            "type": "create_task"
+          },
+          {
+            "status": "awaiting_confirmation",
+            "type": "create_follow_up"
+          }
+        ],
+        "branch_taken": "THEN",
+        "completed_at": null,
+        "condition_matched": true,
+        "created_at": "2026-12-15T02:30:00Z",
+        "error_message": null,
+        "event_key": "manual:4bea6bc4-11f9-4f98-aa1a-26d5ecdd2813",
+        "id": "f9c61b24-62d7-4647-9f6a-a4ee2c04032c",
+        "is_manual": true,
+        "parent_execution_id": null,
+        "retry_count": 0,
+        "started_at": "2026-12-15T02:30:00Z",
+        "status": "Pending Confirmation",
+        "trigger_event": "invoice.payment_status_changed",
+        "trigger_payload": {
+          "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+          "invoice": {
+            "balance_due": 8000.0,
+            "company_name": "Orbit Freight",
+            "created_at": "2026-12-14T22:55:04Z",
+            "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+            "customer_name": "Nadia Kim",
+            "due_date": "2026-11-30",
+            "id": "044ab8b3-48fa-43e8-b7d6-fd55d875249f",
+            "invoice_number": "INV-1042",
+            "is_overdue": true,
+            "issue_date": "2026-11-01",
+            "notes": "",
+            "opportunity_id": null,
+            "paid_amount": 4000.0,
+            "project_id": "bd1fea35-9872-4756-a173-bb85c3b590fc",
+            "project_name": "API integration",
+            "status": "Partially Paid",
+            "subtotal": 12000.0,
+            "tax_amount": 0.0,
+            "tax_rate": 0.0,
+            "title": "Integration milestone",
+            "total_amount": 12000.0,
+            "updated_at": "2026-12-14T22:55:04Z",
+            "workspace_id": "00000000-0000-4000-8000-000000000004"
+          },
+          "invoice_id": "044ab8b3-48fa-43e8-b7d6-fd55d875249f",
+          "payment": {
+            "amount": 4000.0,
+            "created_at": "2026-12-14T22:55:04Z",
+            "id": "3209a2c4-31f6-4bbe-b04b-0518c00f73f7",
+            "invoice_id": "044ab8b3-48fa-43e8-b7d6-fd55d875249f",
+            "notes": "",
+            "payment_date": "2026-11-14",
+            "payment_method": "Bank Transfer",
+            "reference": "DEP-1042",
+            "updated_at": "2026-12-14T22:55:04Z",
+            "workspace_id": "00000000-0000-4000-8000-000000000004"
+          },
+          "project_id": "bd1fea35-9872-4756-a173-bb85c3b590fc"
+        },
+        "updated_at": "2026-12-15T02:30:00Z",
+        "workflow_id": "52ecc7ab-f6c3-4437-b75c-9908b335d441",
+        "workflow_name": "Invoice collection follow-up",
+        "workspace_id": "00000000-0000-4000-8000-000000000004"
+      },
+      {
+        "action_results": [],
+        "branch_taken": "NONE",
+        "completed_at": "2026-12-15T02:17:00Z",
+        "condition_matched": false,
+        "created_at": "2026-12-15T02:17:00Z",
+        "error_message": null,
+        "event_key": "manual:4a3adfb2-2c92-4835-b9d8-5cb69127625a",
+        "id": "65b5bd31-b98c-4831-acb6-b79c89d44fda",
+        "is_manual": true,
+        "parent_execution_id": null,
+        "retry_count": 0,
+        "started_at": "2026-12-15T02:17:00Z",
+        "status": "Skipped",
+        "trigger_event": "invoice.payment_status_changed",
+        "trigger_payload": {},
+        "updated_at": "2026-12-15T02:17:00Z",
+        "workflow_id": "52ecc7ab-f6c3-4437-b75c-9908b335d441",
+        "workflow_name": "Invoice collection follow-up",
+        "workspace_id": "00000000-0000-4000-8000-000000000004"
+      },
+      {
+        "action_results": [],
+        "branch_taken": "THEN",
+        "completed_at": "2026-12-15T02:10:00Z",
+        "condition_matched": true,
+        "created_at": "2026-12-15T02:10:00Z",
+        "error_message": "create_follow_up requires a customer_id or lead_id in the trigger payload.",
+        "event_key": "manual:ad1ac497-295a-49b9-9c8c-c8c211dee710",
+        "id": "3b9aac94-c522-4635-a01f-ee429aae5049",
+        "is_manual": true,
+        "parent_execution_id": null,
+        "retry_count": 0,
+        "started_at": "2026-12-15T02:10:00Z",
+        "status": "Failed",
+        "trigger_event": "lead.created",
+        "trigger_payload": {
+          "lead": {
+            "estimated_value": 6000
+          }
+        },
+        "updated_at": "2026-12-15T02:10:00Z",
+        "workflow_id": "be4f7f62-bc1c-4d46-9264-1aee9537c690",
+        "workflow_name": "Deal qualification",
+        "workspace_id": "00000000-0000-4000-8000-000000000004"
+      }
+    ],
+    "role": "Owner",
+    "summary": {
+      "active_workflows": 3,
+      "draft_workflows": 1,
+      "failed_executions": 1,
+      "inactive_workflows": 0,
+      "pending_confirmations": 1,
+      "successful_executions": 1,
+      "total_executions": 4,
+      "total_workflows": 4
+    }
+  },
+  "catalog": {
+    "actions": [
+      {
+        "consequential": false,
+        "description": "Create a follow-through task linked to the workspace record.",
+        "id": "create_task",
+        "label": "Create Task"
+      },
+      {
+        "consequential": false,
+        "description": "Assign the created or triggered task to a team member UUID.",
+        "id": "assign_task",
+        "label": "Assign Task"
+      },
+      {
+        "consequential": false,
+        "description": "Schedule a CRM follow-up linked to the customer or lead.",
+        "id": "create_follow_up",
+        "label": "Create Follow-Up Reminder"
+      },
+      {
+        "consequential": true,
+        "description": "Update validated status, priority, or note fields on a record.",
+        "id": "update_record",
+        "label": "Update Record Fields"
+      },
+      {
+        "consequential": false,
+        "description": "Post an attention alert visible in Business Pulse and Dashboard.",
+        "id": "send_notification",
+        "label": "Send Workspace Notification"
+      }
+    ],
+    "operators": [
+      {
+        "id": "equals",
+        "label": "Equals"
+      },
+      {
+        "id": "not_equals",
+        "label": "Does not equal"
+      },
+      {
+        "id": "contains",
+        "label": "Contains"
+      },
+      {
+        "id": "not_contains",
+        "label": "Does not contain"
+      },
+      {
+        "id": "greater_than",
+        "label": "Greater than"
+      },
+      {
+        "id": "greater_or_equal",
+        "label": "Greater than or equal"
+      },
+      {
+        "id": "less_than",
+        "label": "Less than"
+      },
+      {
+        "id": "less_or_equal",
+        "label": "Less than or equal"
+      },
+      {
+        "id": "is_empty",
+        "label": "Is empty"
+      },
+      {
+        "id": "is_not_empty",
+        "label": "Is not empty"
+      },
+      {
+        "id": "in",
+        "label": "In comma-separated list"
+      }
+    ],
+    "templates": [
+      {
+        "actions": [
+          {
+            "description": "Prepare welcome checklist and initial project scope for won deal.",
+            "due_in_days": 2,
+            "priority": "High",
+            "title": "Kickoff onboarding for {{lead.title}}",
+            "type": "create_task"
+          },
+          {
+            "due_in_days": 2,
+            "notes": "Automated post-win onboarding reminder.",
+            "title": "Welcome call with {{lead.contact_name}}",
+            "type": "create_follow_up"
+          },
+          {
+            "description": "Onboarding task and follow-up have been created automatically.",
+            "severity": "Low",
+            "title": "Deal Won: {{lead.title}}",
+            "type": "send_notification"
+          }
+        ],
+        "conditions": {
+          "logic": "AND",
+          "rules": [
+            {
+              "field": "lead.status",
+              "operator": "equals",
+              "value": "Won"
+            }
+          ]
+        },
+        "description": "When a sales deal reaches Won, create an onboarding task, schedule a 2-day check-in, and notify the team.",
+        "else_actions": [],
+        "key": "won-deal-onboarding",
+        "name": "Won Deal Onboarding Kit",
+        "requires_confirmation": false,
+        "trigger_config": {
+          "to_status": "Won"
+        },
+        "trigger_event": "lead.status_changed"
+      },
+      {
+        "actions": [
+          {
+            "description": "Confirm primary contact details, billing preferences, and onboarding goals.",
+            "due_in_days": 3,
+            "priority": "Medium",
+            "title": "Verify workspace setup for {{customer.full_name}}",
+            "type": "create_task"
+          },
+          {
+            "due_in_days": 3,
+            "notes": "First-week customer onboarding touchpoint.",
+            "title": "Check-in with {{customer.full_name}}",
+            "type": "create_follow_up"
+          }
+        ],
+        "conditions": {
+          "logic": "AND",
+          "rules": [
+            {
+              "field": "customer.status",
+              "operator": "not_equals",
+              "value": "Churned"
+            }
+          ]
+        },
+        "description": "Automatically schedule a welcome check-in and setup task whenever a new customer joins.",
+        "else_actions": [],
+        "key": "new-customer-welcome",
+        "name": "New Customer Welcome & Follow-Up",
+        "requires_confirmation": false,
+        "trigger_config": {},
+        "trigger_event": "customer.created"
+      },
+      {
+        "actions": [
+          {
+            "description": "High-value opportunity requires founder review within 24 hours.",
+            "due_in_days": 1,
+            "priority": "Urgent",
+            "title": "Fast-track qualification: {{lead.title}}",
+            "type": "create_task"
+          },
+          {
+            "description": "Estimated deal value meets priority threshold ($5,000+).",
+            "severity": "Medium",
+            "title": "High-value lead added: {{lead.title}}",
+            "type": "send_notification"
+          }
+        ],
+        "conditions": {
+          "logic": "AND",
+          "rules": [
+            {
+              "field": "lead.estimated_value",
+              "operator": "greater_or_equal",
+              "value": "5000"
+            }
+          ]
+        },
+        "description": "When a new lead is worth $5,000 or more, create an urgent qualification task; otherwise create a standard follow-up.",
+        "else_actions": [
+          {
+            "due_in_days": 2,
+            "notes": "Scheduled automatically for new lead.",
+            "title": "Standard intro outreach: {{lead.title}}",
+            "type": "create_follow_up"
+          }
+        ],
+        "key": "high-value-lead-fast-track",
+        "name": "High-Value Lead Fast Track",
+        "requires_confirmation": false,
+        "trigger_config": {},
+        "trigger_event": "lead.created"
+      },
+      {
+        "actions": [
+          {
+            "description": "Confirm payment schedule and remaining balance collection.",
+            "due_in_days": 1,
+            "priority": "High",
+            "title": "Follow up on invoice {{invoice.invoice_number}}",
+            "type": "create_task"
+          },
+          {
+            "description": "Invoice transitioned to {{invoice.status}}; follow-up task created.",
+            "severity": "High",
+            "title": "Payment update on {{invoice.invoice_number}}",
+            "type": "send_notification"
+          }
+        ],
+        "conditions": {
+          "logic": "OR",
+          "rules": [
+            {
+              "field": "invoice.status",
+              "operator": "equals",
+              "value": "Overdue"
+            },
+            {
+              "field": "invoice.status",
+              "operator": "equals",
+              "value": "Partially Paid"
+            }
+          ]
+        },
+        "description": "Notify the team and create a collection task when an invoice becomes Overdue or Partially Paid.",
+        "else_actions": [],
+        "key": "overdue-invoice-escalation",
+        "name": "Invoice Payment Alert & Collection",
+        "requires_confirmation": false,
+        "trigger_config": {},
+        "trigger_event": "invoice.payment_status_changed"
+      },
+      {
+        "actions": [
+          {
+            "description": "Confirm all deliverables are handed over and final invoice is issued.",
+            "due_in_days": 2,
+            "priority": "High",
+            "title": "Final sign-off & invoice check: {{project.name}}",
+            "type": "create_task"
+          },
+          {
+            "description": "Post-completion wrap-up task created.",
+            "severity": "Low",
+            "title": "Project completed: {{project.name}}",
+            "type": "send_notification"
+          }
+        ],
+        "conditions": {
+          "logic": "AND",
+          "rules": [
+            {
+              "field": "project.status",
+              "operator": "equals",
+              "value": "Completed"
+            }
+          ]
+        },
+        "description": "When a project is marked Completed, create a final billing & client sign-off task.",
+        "else_actions": [],
+        "key": "project-completion-handoff",
+        "name": "Project Completion Wrap-Up",
+        "requires_confirmation": false,
+        "trigger_config": {
+          "to_status": "Completed"
+        },
+        "trigger_event": "project.status_changed"
+      }
+    ],
+    "triggers": [
+      {
+        "description": "Runs when a new customer profile is added in CRM.",
+        "id": "customer.created",
+        "label": "New Customer Created",
+        "module": "Customers",
+        "sample_fields": [
+          "customer.full_name",
+          "customer.company_name",
+          "customer.customer_type",
+          "customer.status"
+        ]
+      },
+      {
+        "description": "Runs when a new sales lead or opportunity is added.",
+        "id": "lead.created",
+        "label": "New Lead Created",
+        "module": "Customers",
+        "sample_fields": [
+          "lead.title",
+          "lead.status",
+          "lead.estimated_value",
+          "lead.source"
+        ]
+      },
+      {
+        "description": "Runs when a lead moves to a different pipeline stage.",
+        "id": "lead.status_changed",
+        "label": "Lead Status Changed",
+        "module": "Sales Pipeline",
+        "sample_fields": [
+          "lead.status",
+          "previous_status",
+          "lead.estimated_value",
+          "lead.title"
+        ]
+      },
+      {
+        "description": "Runs when a new project is created.",
+        "id": "project.created",
+        "label": "Project Created",
+        "module": "Projects",
+        "sample_fields": [
+          "project.name",
+          "project.status",
+          "project.priority",
+          "project.budget"
+        ]
+      },
+      {
+        "description": "Runs when a project's status changes (e.g., to Completed).",
+        "id": "project.status_changed",
+        "label": "Project Status Changed",
+        "module": "Projects",
+        "sample_fields": [
+          "project.status",
+          "previous_status",
+          "project.priority",
+          "project.name"
+        ]
+      },
+      {
+        "description": "Runs when a new task is created.",
+        "id": "task.created",
+        "label": "Task Created",
+        "module": "Tasks",
+        "sample_fields": [
+          "task.title",
+          "task.priority",
+          "task.status",
+          "task.project_id"
+        ]
+      },
+      {
+        "description": "Runs when a task transitions to Completed.",
+        "id": "task.completed",
+        "label": "Task Completed",
+        "module": "Tasks",
+        "sample_fields": [
+          "task.title",
+          "task.priority",
+          "task.project_id",
+          "task.customer_id"
+        ]
+      },
+      {
+        "description": "Runs when a new invoice is issued or drafted.",
+        "id": "invoice.created",
+        "label": "Invoice Created",
+        "module": "Financial Management",
+        "sample_fields": [
+          "invoice.invoice_number",
+          "invoice.status",
+          "invoice.total_amount"
+        ]
+      },
+      {
+        "description": "Runs when an invoice becomes Paid, Partially Paid, or Overdue.",
+        "id": "invoice.payment_status_changed",
+        "label": "Invoice Payment Status Changed",
+        "module": "Financial Management",
+        "sample_fields": [
+          "invoice.status",
+          "previous_status",
+          "invoice.balance_due",
+          "invoice.total_amount"
+        ]
+      },
+      {
+        "description": "Runs for pending customer/lead follow-ups due today or overdue.",
+        "id": "follow_up.due",
+        "label": "Follow-Up Due",
+        "module": "Customers",
+        "sample_fields": [
+          "follow_up.title",
+          "follow_up.due_date",
+          "follow_up.status"
+        ]
+      },
+      {
+        "description": "Runs only when manually triggered by an authorized team member.",
+        "id": "manual.triggered",
+        "label": "Manual Trigger",
+        "module": "Workflow Automation",
+        "sample_fields": [
+          "note",
+          "customer_id",
+          "project_id"
+        ]
+      }
+    ]
+  },
+  "workflows": [
+    {
+      "actions": [
+        {
+          "description": "Check the payment history before contacting the customer.",
+          "due_in_days": 1,
+          "priority": "High",
+          "title": "Review balance on {{invoice.invoice_number}}",
+          "type": "create_task"
+        },
+        {
+          "due_in_days": 2,
+          "notes": "Review the remaining balance with the customer.",
+          "title": "Confirm payment date for {{invoice.invoice_number}}",
+          "type": "create_follow_up"
+        }
+      ],
+      "conditions": {
+        "logic": "AND",
+        "rules": [
+          {
+            "field": "invoice.balance_due",
+            "operator": "greater_than",
+            "value": "0"
+          },
+          {
+            "field": "invoice.status",
+            "operator": "in",
+            "value": "Partially Paid, Overdue"
+          }
+        ]
+      },
+      "created_at": "2026-12-15T02:10:00Z",
+      "description": "Give the team a collection task and a CRM reminder when an invoice still has a balance.",
+      "else_actions": [],
+      "execution_count": 1,
+      "failure_count": 0,
+      "id": "52ecc7ab-f6c3-4437-b75c-9908b335d441",
+      "last_executed_at": "2026-12-15T02:48:00Z",
+      "name": "Invoice collection follow-up",
+      "requires_confirmation": true,
+      "status": "Active",
+      "success_count": 1,
+      "template_key": null,
+      "trigger_config": {},
+      "trigger_event": "invoice.payment_status_changed",
+      "updated_at": "2026-12-15T02:48:00Z",
+      "workspace_id": "00000000-0000-4000-8000-000000000004"
+    },
+    {
+      "actions": [
+        {
+          "due_in_days": 1,
+          "notes": "",
+          "title": "Review {{lead.title}}",
+          "type": "create_follow_up"
+        }
+      ],
+      "conditions": {
+        "logic": "OR",
+        "rules": [
+          {
+            "field": "lead.estimated_value",
+            "operator": "greater_or_equal",
+            "value": "5000"
+          }
+        ]
+      },
+      "created_at": "2026-12-15T02:10:00Z",
+      "description": "",
+      "else_actions": [
+        {
+          "description": "",
+          "due_in_days": 3,
+          "priority": "Medium",
+          "title": "Qualify {{lead.title}}",
+          "type": "create_task"
+        }
+      ],
+      "execution_count": 1,
+      "failure_count": 1,
+      "id": "be4f7f62-bc1c-4d46-9264-1aee9537c690",
+      "last_executed_at": "2026-12-15T02:10:00Z",
+      "name": "Deal qualification",
+      "requires_confirmation": false,
+      "status": "Active",
+      "success_count": 0,
+      "template_key": null,
+      "trigger_config": {},
+      "trigger_event": "lead.created",
+      "updated_at": "2026-12-15T02:10:00Z",
+      "workspace_id": "00000000-0000-4000-8000-000000000004"
+    },
+    {
+      "actions": [
+        {
+          "description": "",
+          "due_in_days": 0,
+          "priority": "Medium",
+          "title": "Review {{follow_up.title}}",
+          "type": "create_task"
+        }
+      ],
+      "conditions": {
+        "logic": "AND",
+        "rules": []
+      },
+      "created_at": "2026-12-15T02:10:00Z",
+      "description": "",
+      "else_actions": [],
+      "execution_count": 0,
+      "failure_count": 0,
+      "id": "b75cf6ed-6cdf-4f7b-8f50-267c169f6a93",
+      "last_executed_at": null,
+      "name": "Due follow-up review",
+      "requires_confirmation": true,
+      "status": "Active",
+      "success_count": 0,
+      "template_key": null,
+      "trigger_config": {},
+      "trigger_event": "follow_up.due",
+      "updated_at": "2026-12-15T02:10:00Z",
+      "workspace_id": "00000000-0000-4000-8000-000000000004"
+    },
+    {
+      "actions": [
+        {
+          "description": "Confirm all deliverables are handed over and final invoice is issued.",
+          "due_in_days": 2,
+          "priority": "High",
+          "title": "Final sign-off & invoice check: {{project.name}}",
+          "type": "create_task"
+        },
+        {
+          "description": "Post-completion wrap-up task created.",
+          "severity": "Low",
+          "title": "Project completed: {{project.name}}",
+          "type": "send_notification"
+        }
+      ],
+      "conditions": {
+        "logic": "AND",
+        "rules": [
+          {
+            "field": "project.status",
+            "operator": "equals",
+            "value": "Completed"
+          }
+        ]
+      },
+      "created_at": "2026-12-15T02:10:00Z",
+      "description": "When a project is marked Completed, create a final billing & client sign-off task.",
+      "else_actions": [],
+      "execution_count": 0,
+      "failure_count": 0,
+      "id": "9d06d045-977f-4bd9-adf6-675468559656",
+      "last_executed_at": null,
+      "name": "Project Completion Wrap-Up",
+      "requires_confirmation": false,
+      "status": "Draft",
+      "success_count": 0,
+      "template_key": "project-completion-handoff",
+      "trigger_config": {
+        "to_status": "Completed"
+      },
+      "trigger_event": "project.status_changed",
+      "updated_at": "2026-12-15T02:10:00Z",
+      "workspace_id": "00000000-0000-4000-8000-000000000004"
+    }
+  ],
+  "runs": [
+    {
+      "action_results": [
+        {
+          "record_id": "46f2f23a-711a-44e0-bed9-af4cb83fbd11",
+          "status": "completed",
+          "step": 1,
+          "summary": "Created task 'Review balance on INV-1042'",
+          "type": "create_task"
+        },
+        {
+          "record_id": "b5dbdf86-940e-424f-9e1b-aa281a13eb92",
+          "status": "completed",
+          "step": 2,
+          "summary": "Scheduled follow-up 'Confirm payment date for INV-1042' for 2026-12-17",
+          "type": "create_follow_up"
+        }
+      ],
+      "branch_taken": "THEN",
+      "completed_at": "2026-12-15T02:48:00Z",
+      "condition_matched": true,
+      "created_at": "2026-12-15T02:46:00Z",
+      "error_message": null,
+      "event_key": "invoice.payment_status_changed:044ab8b3-48fa-43e8-b7d6-fd55d875249f:Partially Paid:4000.0",
+      "id": "4ad20709-0f3a-4b95-9faf-57695a60c5c6",
+      "is_manual": false,
+      "parent_execution_id": null,
+      "retry_count": 0,
+      "started_at": "2026-12-15T02:46:00Z",
+      "status": "Success",
+      "trigger_event": "invoice.payment_status_changed",
+      "trigger_payload": {
+        "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+        "invoice": {
+          "balance_due": 8000.0,
+          "company_name": "Orbit Freight",
+          "created_at": "2026-12-14T22:55:04Z",
+          "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+          "customer_name": "Nadia Kim",
+          "due_date": "2026-11-30",
+          "id": "044ab8b3-48fa-43e8-b7d6-fd55d875249f",
+          "invoice_number": "INV-1042",
+          "is_overdue": true,
+          "issue_date": "2026-11-01",
+          "notes": "",
+          "opportunity_id": null,
+          "paid_amount": 4000.0,
+          "project_id": "bd1fea35-9872-4756-a173-bb85c3b590fc",
+          "project_name": "API integration",
+          "status": "Partially Paid",
+          "subtotal": 12000.0,
+          "tax_amount": 0.0,
+          "tax_rate": 0.0,
+          "title": "Integration milestone",
+          "total_amount": 12000.0,
+          "updated_at": "2026-12-14T22:55:04Z",
+          "workspace_id": "00000000-0000-4000-8000-000000000004"
+        },
+        "invoice_id": "044ab8b3-48fa-43e8-b7d6-fd55d875249f",
+        "payment": {
+          "amount": 4000.0,
+          "created_at": "2026-12-14T22:55:04Z",
+          "id": "3209a2c4-31f6-4bbe-b04b-0518c00f73f7",
+          "invoice_id": "044ab8b3-48fa-43e8-b7d6-fd55d875249f",
+          "notes": "",
+          "payment_date": "2026-11-14",
+          "payment_method": "Bank Transfer",
+          "reference": "DEP-1042",
+          "updated_at": "2026-12-14T22:55:04Z",
+          "workspace_id": "00000000-0000-4000-8000-000000000004"
+        },
+        "project_id": "bd1fea35-9872-4756-a173-bb85c3b590fc"
+      },
+      "updated_at": "2026-12-15T02:48:00Z",
+      "workflow_id": "52ecc7ab-f6c3-4437-b75c-9908b335d441",
+      "workflow_name": "Invoice collection follow-up",
+      "workspace_id": "00000000-0000-4000-8000-000000000004"
+    },
+    {
+      "action_results": [
+        {
+          "status": "awaiting_confirmation",
+          "type": "create_task"
+        },
+        {
+          "status": "awaiting_confirmation",
+          "type": "create_follow_up"
+        }
+      ],
+      "branch_taken": "THEN",
+      "completed_at": null,
+      "condition_matched": true,
+      "created_at": "2026-12-15T02:30:00Z",
+      "error_message": null,
+      "event_key": "manual:4bea6bc4-11f9-4f98-aa1a-26d5ecdd2813",
+      "id": "f9c61b24-62d7-4647-9f6a-a4ee2c04032c",
+      "is_manual": true,
+      "parent_execution_id": null,
+      "retry_count": 0,
+      "started_at": "2026-12-15T02:30:00Z",
+      "status": "Pending Confirmation",
+      "trigger_event": "invoice.payment_status_changed",
+      "trigger_payload": {
+        "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+        "invoice": {
+          "balance_due": 8000.0,
+          "company_name": "Orbit Freight",
+          "created_at": "2026-12-14T22:55:04Z",
+          "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+          "customer_name": "Nadia Kim",
+          "due_date": "2026-11-30",
+          "id": "044ab8b3-48fa-43e8-b7d6-fd55d875249f",
+          "invoice_number": "INV-1042",
+          "is_overdue": true,
+          "issue_date": "2026-11-01",
+          "notes": "",
+          "opportunity_id": null,
+          "paid_amount": 4000.0,
+          "project_id": "bd1fea35-9872-4756-a173-bb85c3b590fc",
+          "project_name": "API integration",
+          "status": "Partially Paid",
+          "subtotal": 12000.0,
+          "tax_amount": 0.0,
+          "tax_rate": 0.0,
+          "title": "Integration milestone",
+          "total_amount": 12000.0,
+          "updated_at": "2026-12-14T22:55:04Z",
+          "workspace_id": "00000000-0000-4000-8000-000000000004"
+        },
+        "invoice_id": "044ab8b3-48fa-43e8-b7d6-fd55d875249f",
+        "payment": {
+          "amount": 4000.0,
+          "created_at": "2026-12-14T22:55:04Z",
+          "id": "3209a2c4-31f6-4bbe-b04b-0518c00f73f7",
+          "invoice_id": "044ab8b3-48fa-43e8-b7d6-fd55d875249f",
+          "notes": "",
+          "payment_date": "2026-11-14",
+          "payment_method": "Bank Transfer",
+          "reference": "DEP-1042",
+          "updated_at": "2026-12-14T22:55:04Z",
+          "workspace_id": "00000000-0000-4000-8000-000000000004"
+        },
+        "project_id": "bd1fea35-9872-4756-a173-bb85c3b590fc"
+      },
+      "updated_at": "2026-12-15T02:30:00Z",
+      "workflow_id": "52ecc7ab-f6c3-4437-b75c-9908b335d441",
+      "workflow_name": "Invoice collection follow-up",
+      "workspace_id": "00000000-0000-4000-8000-000000000004"
+    },
+    {
+      "action_results": [],
+      "branch_taken": "NONE",
+      "completed_at": "2026-12-15T02:17:00Z",
+      "condition_matched": false,
+      "created_at": "2026-12-15T02:17:00Z",
+      "error_message": null,
+      "event_key": "manual:4a3adfb2-2c92-4835-b9d8-5cb69127625a",
+      "id": "65b5bd31-b98c-4831-acb6-b79c89d44fda",
+      "is_manual": true,
+      "parent_execution_id": null,
+      "retry_count": 0,
+      "started_at": "2026-12-15T02:17:00Z",
+      "status": "Skipped",
+      "trigger_event": "invoice.payment_status_changed",
+      "trigger_payload": {},
+      "updated_at": "2026-12-15T02:17:00Z",
+      "workflow_id": "52ecc7ab-f6c3-4437-b75c-9908b335d441",
+      "workflow_name": "Invoice collection follow-up",
+      "workspace_id": "00000000-0000-4000-8000-000000000004"
+    },
+    {
+      "action_results": [],
+      "branch_taken": "THEN",
+      "completed_at": "2026-12-15T02:10:00Z",
+      "condition_matched": true,
+      "created_at": "2026-12-15T02:10:00Z",
+      "error_message": "create_follow_up requires a customer_id or lead_id in the trigger payload.",
+      "event_key": "manual:ad1ac497-295a-49b9-9c8c-c8c211dee710",
+      "id": "3b9aac94-c522-4635-a01f-ee429aae5049",
+      "is_manual": true,
+      "parent_execution_id": null,
+      "retry_count": 0,
+      "started_at": "2026-12-15T02:10:00Z",
+      "status": "Failed",
+      "trigger_event": "lead.created",
+      "trigger_payload": {
+        "lead": {
+          "estimated_value": 6000
+        }
+      },
+      "updated_at": "2026-12-15T02:10:00Z",
+      "workflow_id": "be4f7f62-bc1c-4d46-9264-1aee9537c690",
+      "workflow_name": "Deal qualification",
+      "workspace_id": "00000000-0000-4000-8000-000000000004"
+    }
+  ],
+  "task": {
+    "id": "46f2f23a-711a-44e0-bed9-af4cb83fbd11",
+    "workspace_id": "00000000-0000-4000-8000-000000000004",
+    "created_at": "2026-12-14T23:19:55Z",
+    "updated_at": "2026-12-14T23:19:55Z",
+    "project_id": "bd1fea35-9872-4756-a173-bb85c3b590fc",
+    "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+    "title": "Review balance on INV-1042",
+    "description": "Check the payment history before contacting the customer.",
+    "assigned_to": null,
+    "status": "Todo",
+    "priority": "High",
+    "start_date": null,
+    "due_date": "2026-12-16",
+    "completed_at": null
+  },
+  "followUp": {
+    "id": "b5dbdf86-940e-424f-9e1b-aa281a13eb92",
+    "workspace_id": "00000000-0000-4000-8000-000000000004",
+    "created_at": "2026-12-14T23:19:55Z",
+    "updated_at": "2026-12-14T23:19:55Z",
+    "customer_id": "99ff3c87-e6e9-44d5-aa62-ef2a22341a57",
+    "lead_id": null,
+    "title": "Confirm payment date for INV-1042",
+    "due_date": "2026-12-17",
+    "status": "Pending",
+    "notes": "Review the remaining balance with the customer.",
+    "completed_at": null
+  }
+}

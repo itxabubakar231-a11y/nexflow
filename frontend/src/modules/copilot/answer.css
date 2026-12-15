@@ -1,0 +1,96 @@
+.ans-result {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  line-height: 1.62;
+}
+.ans-body > * + * {
+  margin-top: 0.68em;
+}
+.ans-body h4,
+.ans-body strong,
+.ans-evidence h4 {
+  font-weight: 600;
+}
+.ans-body :is(ul, ol) {
+  list-style: revert;
+  padding-left: 1.35em;
+}
+.ans-body li {
+  display: list-item;
+  margin: 0.25em 0;
+  padding: 0;
+}
+.ans-body code {
+  background: #eff4ef;
+  border-radius: 3px;
+  padding: 0.08em 0.25em;
+}
+.ans-table {
+  max-width: 100%;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.ans-table table {
+  width: 100%;
+  font-size: 0.94em;
+  font-variant-numeric: tabular-nums;
+}
+.ans-table :is(th, td) {
+  text-align: start;
+  border-bottom: 1px solid var(--line);
+  padding: 0.46em 0.6em;
+  min-width: 6em;
+}
+.ans-table th {
+  background: var(--canvas);
+  font-weight: 570;
+}
+.ans-evidence {
+  margin-top: 1rem;
+  border-top: 1px solid var(--line);
+  padding-top: 0.55rem;
+  font-size: 0.93em;
+}
+.ans-evidence summary {
+  cursor: pointer;
+  color: var(--emerald);
+  font-weight: 520;
+  padding: 0.33rem 0;
+}
+.ans-evidence p {
+  color: var(--muted);
+  margin: 0.2em 0 0.4em;
+}
+.ans-evidence button,
+.ans-copy button,
+.ans-copy {
+  display: flex;
+  gap: 0.42em;
+  align-items: center;
+  color: var(--emerald);
+  font-weight: 520;
+}
+.ans-copy {
+  margin-top: 0.72rem;
+  color: var(--muted);
+  font-size: 0.86em;
+  flex-wrap: wrap;
+}
+.ans-copy button {
+  color: inherit;
+  padding: 0.25rem 0.25rem 0.25rem 0;
+}
+.ans-copy button:hover,
+.ans-evidence button:hover {
+  color: var(--hover);
+  text-decoration: underline;
+}
+.ans-result button svg.lucide {
+  width: 1.08em;
+  height: 1.08em;
+}
+
+.ans-evidence details[open] p,
+.ans-evidence details[open] button {
+  animation: nfFadeInUp 160ms var(--ease);
+}

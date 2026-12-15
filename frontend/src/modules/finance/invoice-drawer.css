@@ -1,0 +1,17 @@
+.nf-invoice-drawer {
+  width: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  border: none;
+  padding: 0;
+  background: transparent;
+}
+.nf-invoice-drawer::backdrop {
+  background: rgb(6 30 22 / 0.42);
+}
+.nf-invoice-drawer[open] > div {
+  margin-left: auto;
+  animation: nfFadeInUp 180ms var(--ease);
+}
